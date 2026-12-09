@@ -1,0 +1,162 @@
+
+
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Background Video */
+        .background-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+        }
+
+
+
+        .weather-icons{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+#aqinavbar {
+    background: #22272C;
+}
+
+#aqinavbar .input-group {
+    background: #30383E;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#aqinavbar .input-group-text,
+#aqinavbar .form-control {
+    background: transparent;
+    border: none;
+    color: white;
+}
+
+#aqinavbar .form-control::placeholder {
+    color: #ADB5BD;
+}
+
+#aqinavbar .small-label {
+    display: block;
+    font-size: 9px;
+    color: #ADB5BD;
+}
+
+#aqinavbar .dropdown-menu {
+    background: #22272C;
+}
+
+#aqinavbar .dropdown-item {
+    color: white;
+}
+
+#aqinavbar .dropdown-item:hover {
+    background: #374151;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hourly-card {
+    background: rgba(43, 51, 52, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+   
+    color: white;
+}
+
+.hourly-card small {
+    font-size: 11px;
+    color: #ffffff;
+}
+
+
+.btnbg{
+
+
+     background-color: rgb(99, 188, 240);
+
+      
+}
+
+
+/* Default selected button */
+.btn-check:checked + .btn-outline-dark {
+    background-color: #1a69b8;
+    
+    border-color: #212529;
+    color: white;
+}
+
+/* Unselected button */
+.btn-check:not(:checked) + .btn-outline-dark {
+    background-color: #040404;
+    border-color: #0d6efd;
+    color: white;
+}
+
+/* Remove focus shadow */
+.btn-check:focus + .btn-outline-dark {
+    box-shadow: none;
+}
+
+
+
+
+ .aqi-gauge {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        overflow: visible;
+    }
+
+    @media (max-width: 576px) {
+        .aqi-gauge {
+            max-width: 280px;
+        }
+    }
+
+
+
+
+
+
+

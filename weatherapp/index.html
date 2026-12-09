@@ -1,0 +1,1013 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AQI Dashboard</title>
+    
+
+    
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+
+       <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
+
+
+
+     <link rel="stylesheet" href="weather.css">
+    
+    
+    
+
+</head>
+
+<body  >
+
+     <!-- Background Video -->
+    <video class="background-video" autoplay muted loop playsinline>
+        <source src="1.mp4" type="video/mp4">
+    </video>
+
+
+
+
+    <!-- HEADER START -->
+  
+<header class="bg-dark border-bottom sticky-top ">
+
+    <!-- MAIN NAVBAR -->
+   
+
+
+<nav class="navbar navbar-dark bg-dark d-none d-xl-block p-0 ">
+    <div class="container-fluid   p-1 ps-4">
+
+        <div class="d-flex align-items-center w-100 gap-2">
+
+            <!-- Logo -->
+            <a href="#" class="navbar-brand mb-0 fs-1 flex-shrink-0">
+                <span class="text-info">AQI</span><sup class="small fs-6">®</sup>
+            </a>
+
+            <!-- Search Bar -->
+            <div class="input-group w-25 flex-shrink-0">
+                <span class="input-group-text bg-secondary bg-opacity-25 text-secondary border-0">
+                    <i class="bi bi-search"></i>
+                </span>
+
+                <input type="search"
+                    class="form-control bg-secondary bg-opacity-25 text-light border-0"
+                    placeholder="Search any Location, City, State or Country...">
+
+                <span class="input-group-text bg-secondary bg-opacity-25 text-info border-0">
+                    <i class="bi bi-crosshair"></i>
+                </span>
+            </div>
+
+            <!-- Video Icon -->
+            <button class="btn btn-danger rounded-circle flex-shrink-0">
+                <i class="bi bi-camera-video-fill"></i>
+            </button>
+
+            <!-- Main Navigation -->
+
+                
+          
+  
+            <!-- Divider -->
+            <!-- <div class="vr text-secondary"></div> -->
+
+            
+
+            <!-- Settings -->
+            <div class="d-flex align-items-center gap-4 flex-shrink-0 px-4  ">
+
+
+                           
+    <!-- Ranking Dropdown -->
+                <div class="dropdown">
+                    <button class="btn btn-dark text-light dropdown-toggle text-start p-1"
+                        data-bs-toggle="dropdown">
+                        
+                        Ranking
+                      
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li>
+                <a class="dropdown-item" href="#">City Ranking</a>
+            </li>
+            <li>
+                <a class="dropdown-item" href="#">Country Ranking</a>
+            </li>
+                    
+                    </ul>
+                </div>
+
+                <div class="vr text-secondary"></div>
+
+                 <!-- Products Dropdown -->
+                <div class="dropdown">
+                    <button class="btn btn-dark text-light dropdown-toggle text-start p-1"
+                        data-bs-toggle="dropdown">
+                          Products
+                        
+                    </button>
+                    <ul class="dropdown-menu">
+                         <li>
+                <a class="dropdown-item" href="#">Air Purifier</a>
+            </li>
+            <li>
+                <a class="dropdown-item" href="#">Air Quality Monitor</a>
+            </li>
+                    
+                    </ul>
+                </div>
+
+                <div class="vr text-secondary"></div>
+
+                
+                    <!-- Resources Dropdown -->
+                <div class="dropdown">
+                    <button class="btn btn-dark text-light dropdown-toggle text-start p-1"
+                        data-bs-toggle="dropdown">
+                           Resources
+                    </button>
+                    <ul class="dropdown-menu">
+                       <li>
+                <a class="dropdown-item" href="#">About AQI</a>
+            </li>
+            <li>
+                <a class="dropdown-item" href="#">Blog</a>
+            </li>
+                    </ul>
+                </div>
+
+
+
+                <!-- AQI Standard -->
+                <div class="dropdown">
+                    <button class="btn btn-dark text-light dropdown-toggle text-start p-1"
+                        data-bs-toggle="dropdown">
+                        <span class="d-block text-secondary" style="font-size: 9px;">
+                            AQI Standard
+                        </span>
+                        <span class="small">🇺🇸 AQI-US</span>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">AQI-US</a></li>
+                        <li><a class="dropdown-item" href="#">AQI-India</a></li>
+                    </ul>
+                </div>
+
+                <div class="vr text-secondary"></div>
+
+                <!-- Temperature -->
+                <div class="dropdown">
+                    <button class="btn btn-dark text-light dropdown-toggle text-start p-1"
+                        data-bs-toggle="dropdown">
+                        <span class="d-block text-secondary" style="font-size: 9px;">
+                            Temp. Unit
+                        </span>
+                        <span class="small">°C</span>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">°C</a></li>
+                        <li><a class="dropdown-item" href="#">°F</a></li>
+                    </ul>
+                </div>
+
+                <div class="vr text-secondary"></div>
+
+                <!-- Language -->
+                <div class="dropdown">
+                    <button class="btn btn-dark text-light dropdown-toggle text-start p-1"
+                        data-bs-toggle="dropdown">
+                        <span class="d-block text-secondary" style="font-size: 9px;">
+                            Preferred Language
+                        </span>
+                        <span class="small">🇮🇳 English-IN</span>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">English</a></li>
+                        <li><a class="dropdown-item" href="#">Hindi</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Login -->
+            <a href="#" class="btn btnbg text-light rounded-3 px-4 ms-auto flex-shrink-0">
+                Login <i class="bi bi-box-arrow-up-right ms-1"></i>
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+
+
+    
+<nav class="navbar navbar-dark bg-dark d-xl-none">
+
+    <div class="container-fluid px-3 ">
+
+        <!-- LOGO -->
+        <div class="d-flex align-items-center w-100 gap-2">
+
+            <a href="#" class="navbar-brand fs-2 mb-0">
+                <span class="text-primary">AQI</span>.IN
+            </a>
+
+            <!-- SEARCH -->
+            <div class="input-group flex-grow-1 bg-secondary opacity-25">
+
+                <span class="input-group-text">
+                    <i class="bi bi-search"></i>
+                </span>
+
+                <input type="search"
+                    class="form-control"
+                    placeholder="Search Location...">
+
+            </div>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler flex-shrink-0"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#mobileMenu"
+                aria-controls="mobileMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+
+<!-- <nav class=" ">
+
+    <div class="container-fluid ps-5 p-2  ">
+
+        
+
+        <button class="btn  text-light flex-shrink-0">Live weather</button>
+
+        <button class="btn  text-light flex-shrink-0">Hourly</button>
+        
+        <button class="btn  text-light flex-shrink-0">Monthly</button>
+          
+                <button class="btn  text-light flex-shrink-0">Ranking</button>
+
+        <button class="btn  text-light flex-shrink-0">History</button>
+    </div>
+</nav> -->
+<nav class="navbar navbar-dark bg-dark w-100">
+
+    <div class="weather-scroll d-flex flex-nowrap gap-3 px-3 py-2">
+
+        <button class="btn text-light flex-shrink-0">
+            Live Weather
+        </button>
+
+        <button class="btn text-light flex-shrink-0">
+            Hourly
+        </button>
+
+        <button class="btn text-light flex-shrink-0">
+            Monthly
+        </button>
+
+        <button class="btn text-light flex-shrink-0">
+            Ranking
+        </button>
+
+        <button class="btn text-light flex-shrink-0">
+            History
+        </button>
+
+    </div>
+
+</nav>
+
+
+
+
+    <!-- MOBILE OFFCANVAS -->
+    <div class="offcanvas offcanvas-end"
+        tabindex="-1"
+        id="mobileMenu"
+        aria-labelledby="mobileMenuLabel">
+
+        <!-- HEADER -->
+        <div class="offcanvas-header border-bottom">
+
+            <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel">
+                <span class="text-success">AQI</span>.IN
+            </h5>
+
+            <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close">
+            </button>
+
+        </div>
+
+        <!-- BODY -->
+        <div class="offcanvas-body">
+
+            <div class="accordion" id="mobileAccordion">
+
+                <!-- RANKING -->
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#mobileRanking">
+                            Ranking
+                        </button>
+                    </h2>
+
+                    <div id="mobileRanking"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#mobileAccordion">
+
+                        <div class="accordion-body d-grid gap-3">
+                            <a href="#">Live AQI Ranking</a>
+                            <a href="#">Live Weather Ranking</a>
+                            <a href="#">City Historic AQI Ranking</a>
+                            <a href="#">Country Historic AQI Ranking</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PRODUCTS -->
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#mobileProducts">
+                            Products
+                        </button>
+                    </h2>
+
+                    <div id="mobileProducts"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#mobileAccordion">
+
+                        <div class="accordion-body d-grid gap-3">
+                            <a href="#">Air Quality Map</a>
+                            <a href="#">Mobile App</a>
+                            <a href="#">Web Dashboard</a>
+                            <a href="#">TV App</a>
+                            <a href="#">API</a>
+                            <a href="#">Widgets</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RESOURCES -->
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#mobileResources">
+                            Resources
+                        </button>
+                    </h2>
+
+                    <div id="mobileResources"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#mobileAccordion">
+
+                        <div class="accordion-body d-grid gap-3">
+                            <a href="#">Blogs</a>
+                            <a href="#">About Us</a>
+                            <a href="#">FAQs</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOBILE SETTINGS -->
+            <div class="mt-4 d-grid gap-3">
+
+                <div>
+                    <label class="form-label small">AQI Standard</label>
+                    <select class="form-select">
+                        <option>AQI-US</option>
+                        <option>AQI-IN</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="form-label small">Temperature Unit</label>
+                    <select class="form-select">
+                        <option>°C</option>
+                        <option>°F</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="form-label small">Preferred Language</label>
+                    <select class="form-select">
+                        <option>English-IN</option>
+                        <option>English-US</option>
+                    </select>
+                </div>
+
+                <a href="#" class="btn btn-primary">
+                    Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main>
+
+
+     <!-- LOCATION TITLE -->
+
+  <section class="p-1 p-sm-5">
+
+        <div class="container-fluid  ">
+             <div class="mt-5">
+            <p class="text-dark fs-4 mb-1">
+              <i class="bi bi-houses"></i>  Weather <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-compact-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M6.776 1.553a.5.5 0 0 1 .671.223l3 6a.5.5 0 0 1 0 .448l-3 6a.5.5 0 1 1-.894-.448L9.44 8 6.553 2.224a.5.5 0 0 1 .223-.671"/>
+</svg> Delhi <i class="bi bi-chevron-compact-right"></i> India
+            </p>
+
+
+    </div>
+
+   
+    <div class ="container-fluid d-flex justify-content-between"> 
+
+
+<div class="btn-group p-2" role="group ">
+
+    <input type="radio" class="btn-check p-2"
+        name="btnradio" id="btnradio1"
+        autocomplete="off" checked>
+
+    <label class="btn btn-outline-dark p-2"
+        for="btnradio1">AQI</label>
+
+    <input type="radio" class="btn-check p-2"
+        name="btnradio" id="btnradio2"
+        autocomplete="off">
+
+    <label class="btn btn-outline-dark p-2"
+        for="btnradio2">Weather</label>
+
+
+
+
+
+    </div>
+   <div class="buttons d-flex gap-2 gap-sm-5"></div>
+         <button type="button" class="btn bg-light opacity-25 text-black">
+
+    <span class="d-none d-md-inline">AQI </span>map
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+        width="24" height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round">
+
+        <line x1="2" x2="5" y1="12" y2="12"/>
+        <line x1="19" x2="22" y1="12" y2="12"/>
+        <line x1="12" x2="12" y1="2" y2="5"/>
+        <line x1="12" x2="12" y1="19" y2="22"/>
+        <circle cx="12" cy="12" r="7"/>
+        <circle cx="12" cy="12" r="3"/>
+
+    </svg>
+
+</button>
+       <button type="button"
+    class="btn bg-light opacity-25 text-black d-none d-md-block">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+        width="24" height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round">
+
+        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+        <circle cx="12" cy="10" r="3"/>
+    </svg>
+
+    Location
+</button>
+
+
+      <button type="button" class="btn bg-light opacity-25 text-black">
+
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg> </button>
+ 
+  <button type="button" class="btn bg-light opacity-25 text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2 preview-icon"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg></button>
+ 
+</div>
+</div>
+
+
+
+
+
+            <div class="row">
+
+       
+                <div class="col-md-6">
+
+                    <div class="card bg-transparent"  style="border:none"  >
+          
+  <div class="card-body">
+   
+    <h1 class="card-title "> Delhi  Weather Conditions</h1>
+    <h2 class="card-text">  Current Temperature Level</h2>
+
+
+    <div class="row">
+
+    
+
+    <div class="col"> 
+         
+        <h1 class="display-2 d-flex fw-semibold mb-0">
+             <span><img src="https://www.aqi.in/media/weather-icons/sunny.svg" alt=""></span>
+        
+                                22°C
+                            </h1>
+
+                            <p class="text-secondary mb-2">
+                                <span>23°C</span>
+                                <span class="mx-2">/</span>
+                                <span>15°C</span> <br>
+                                <span class=" btn btn-danger opacity-50 mt-2">pleasent</span>
+                               
+                            </p>
+                            
+
+    </div>
+
+    <div class="col"> 
+        
+    
+
+     
+              <span class="">
+                                     particaly cloude
+              </span>
+
+                            <p class="text-secondary mb-2">
+                                <span><img  class="weather-icons"  src="https://airquality.aqi.in/public/sensors-meta-json-v2/sensor-icons/temperature.svg" alt=""></span>
+                                <span>feels like 19c</span> <br>
+
+                                <span><img class ="weather-icons"   src="https://airquality.aqi.in/public/sensors-meta-json-v2/sensor-icons/rainfall.svg" alt=""></span>
+                               
+                                <span>chanse of rain  2%</span> <br>
+                                
+                            
+
+
+                        
+                            
+
+    </div>
+   </div>
+
+   <div class="row gap-3">
+     <div class="col hourly-card p-2 rounded-3">
+        <span>
+
+           <svg
+    viewBox="0 0 800 300"
+    preserveAspectRatio="xMidYMid meet"
+    xmlns="http://www.w3.org/2000/svg"
+    class="aqi-gauge">
+
+    <defs>
+        <radialGradient id="bgGrad" cx="50%" cy="50%" r="75%" fx="50%" fy="30%">
+            <stop offset="0%" stop-color="#eaf4f7"/>
+            <stop offset="100%" stop-color="#d1e3e9"/>
+        </radialGradient>
+
+        <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#59b61f"/>
+            <stop offset="20%" stop-color="#EEC732"/>
+            <stop offset="40%" stop-color="#EA8C34"/>
+            <stop offset="60%" stop-color="#E95478"/>
+            <stop offset="80%" stop-color="#B33FBA"/>
+            <stop offset="100%" stop-color="#C92033"/>
+        </linearGradient>
+
+        <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+            <feOffset dx="0" dy="2" result="offsetblur"/>
+            <feComponentTransfer>
+                <feFuncA type="linear" slope="0.25"/>
+            </feComponentTransfer>
+            <feMerge>
+                <feMergeNode/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+
+    <!-- Gauge Background -->
+    <path
+        d="M 100 190 A 450 450 0 0 1 700 190"
+        fill="none"
+        stroke="url(#gaugeGrad)"
+        stroke-width="28"
+        stroke-linecap="round"
+    />
+
+    <!-- AQI Text -->
+    <text
+        x="400"
+        y="215"
+        text-anchor="middle"
+        style="fill: currentColor; font-size: 400%; text-transform: uppercase;">
+        Unhealthy
+    </text>
+
+    <!-- Indicator -->
+    <circle
+        r="21"
+        fill="#f8faff"
+        filter="url(#shadow)"
+        style="
+            offset-path: path('M 100 190 A 450 450 0 0 1 700 190');
+            offset-distance: 52.8239%;
+        "
+    />
+
+</svg>
+
+        </span>
+
+        <span>146 AQI</span> <br>
+
+        <span>Sensetive People Effect</span>
+    </div>
+     <div class="col hourly-card p-2 rounded-3">
+        <span>
+            
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="48"
+    height="48"
+    viewBox="0 0 24 24"
+    fill="none"
+    style="backdrop-filter: blur(10px); border-radius: 50%; background: rgba(255,255,255,0.15);">
+
+    <circle cx="12" cy="12" r="12"
+        fill="rgba(255,255,255,0.12)"
+        stroke="rgba(255,255,255,0.35)"
+        stroke-width="0.5"/>
+
+    <path fill="#15BDFF" d="M11.129 19.215c-1.567-.204-2.97-1.226-3.68-2.67-.408-.832-.449-1.023-.449-2.14.014-1.649.259-2.208 2.248-5.246.982-1.5 1.745-2.821 1.935-3.366.518-1.458 1.063-1.458 1.581 0 .19.545.954 1.867 1.935 3.366.886 1.349 1.758 2.807 1.922 3.243 1.444 3.802-1.418 7.358-5.492 6.813m-.3-3.393c.123-.218-.136-.422-.409-.313-.177.068-.19.122-.068.272.191.232.34.245.477.041m2.835-2.834c.122-.205-.314-.49-.491-.314-.068.068-.095.205-.055.287.123.177.45.19.546.027"/>
+
+    <path fill="#ffffff" d="M10.025 16.274c-.3-.327-.3-.967.014-1.199.368-.286.94-.231 1.172.11.286.408.272.735-.055 1.062-.34.34-.844.354-1.13.027M11.592 14.708c-1.13-1.131-1.799-1.908-1.799-2.085 0-.327.246-.6.546-.6.122 0 1.062.845 2.084 1.895 1.5 1.499 1.854 1.935 1.772 2.139-.11.3-.3.463-.586.463-.11 0-1.022-.817-2.017-1.812M12.737 13.356c-.287-.409-.273-.735.054-1.062.368-.369.872-.341 1.2.068.463.585.095 1.294-.668 1.294a.7.7 0 0 1-.586-.3"/>
+</svg>
+
+          </span>
+
+        <span>humadity</span> <br>
+        <span>31 %</span> <br>
+
+
+
+        <span> low moisture eefect</span>
+
+    </div>
+   </div>
+  </div>
+</div>
+
+  
+
+
+                    
+
+                    
+
+                </div>
+
+                <div class = "col-md-6">
+                    
+
+ 
+<!-- RIGHT HOURLY WEATHER CARD -->
+
+
+    <div class="hourly-card p-3 rounded-4 text-light">
+
+        <!-- HEADER -->
+        <div class="d-flex align-items-center gap-2 mb-4">
+
+            <button class="btn btn-primary btn-sm px-3">
+                Hourly
+            </button>
+
+            <button class="btn btn-secondary btn-sm px-3">
+                Daily
+            </button>
+
+        </div>
+
+        <!-- HORIZONTAL SCROLL -->
+        <div class="d-flex overflow-x-auto flex-nowrap gap-3 pb-3">
+
+            
+<div class="text-center flex-shrink-0" style="width: 65px;">
+    <small>Now</small>
+    <img class="weather-icons" src="https://www.aqi.in/media/weather-icons/sunny.svg" alt="Sunny">
+    <span>23°</span>
+    <hr class="border-light opacity-25">
+    <small>☁️ 4%</small>
+</div>
+
+<div class="text-center flex-shrink-0" style="width: 65px;">
+    <small>3 PM</small>
+    <img class="weather-icons" src="https://www.aqi.in/media/weather-icons/sunny.svg" alt="Sunny">
+    <span>22°</span>
+    <hr class="border-light opacity-25">
+    <small>☁️ 3%</small>
+</div>
+
+<div class="text-center flex-shrink-0" style="width: 65px;">
+    <small>4 PM</small>
+    <img class="weather-icons" src="https://www.aqi.in/media/weather-icons/clear.svg" alt="Clear">
+    <span>21°</span>
+    <hr class="border-light opacity-25">
+    <small>☁️ 8%</small>
+</div>
+
+<div class="text-center flex-shrink-0" style="width: 65px;">
+    <small>5 PM</small>
+    <img class="weather-icons" src="https://www.aqi.in/media/weather-icons/partly-cloudy.svg" alt="Partly Cloudy">
+    <span>20°</span>
+    <hr class="border-light opacity-25">
+    <small>☁️ 8%</small>
+</div>
+
+<div class="text-center flex-shrink-0" style="width: 65px;">
+    <small>6 PM</small>
+    <img class="weather-icons" src="https://www.aqi.in/media/weather-icons/partly-cloudy.svg" alt="Partly Cloudy">
+    <span>19°</span>
+    <hr class="border-light opacity-25">
+    <small>☁️ 6%</small>
+</div>
+
+<div class="text-center flex-shrink-0" style="width: 65px;">
+    <small>7 PM</small>
+    <img class="weather-icons" src="https://www.aqi.in/media/weather-icons/clear.svg" alt="Clear Night">
+    <span>19°</span>
+    <hr class="border-light opacity-25">
+    <small>☁️ 5%</small>
+</div>
+
+
+        </div>
+
+        <p class="small mt-3 mb-0 text-light">
+            It may stay partly cloudy and comfortable.
+        </p>
+
+    </div>
+
+
+
+
+                </div>
+                
+            </div>
+
+
+        </div>
+
+    
+    <!-- <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4 p-2">
+
+       
+
+            <h4 class="fw-bold mb-0">
+                Delhi Weather Conditions
+            </h4>
+             <h6 class="fw-bold mb-0">
+                current Weather Conditions
+            </h6>
+        </div> -->
+
+       
+    </div>
+
+    </section>
+    
+
+<!-- Weather Parameters -->
+<div class="container my-4">
+  <h4 class="fw-bold mb-3">Weather Parameters</h4>
+
+  <div class="row g-3">
+
+    <!-- Wind Direction -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">Wind Direction</span>
+            <i class="bi bi-compass fs-4 text-primary"></i>
+          </div>
+          <h4 class="fw-bold mt-3">WNW</h4>
+          <p class="text-secondary mb-0">296°</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wind Speed -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm hourly-card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">Wind Speed</span>
+            <i class="bi bi-wind fs-4 text-primary"></i>
+          </div>
+          
+
+            <img src="https://www.aqi.in/media/pages/weather/gust-speed.svg
+" alt="">
+
+
+          <h4 class="fw-bold mt-3">14.4</h4>
+          <p class="text-secondary mb-0">km/h</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wind Gust -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm hourly-card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">Wind Gust</span>
+            <i class="bi bi-tornado fs-4 text-primary"></i>
+          </div>
+          <h4 class="fw-bold mt-3">7.8</h4>
+          <p class="text-secondary mb-0">m/s</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cloud Cover -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm hourly-card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">Cloud Cover</span>
+            <i class="bi bi-cloud fs-4 text-primary"></i>
+          </div>
+          <h4 class="fw-bold mt-3">7%</h4>
+          <p class="text-secondary mb-0">Cloud coverage</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Visibility -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm hourly-card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">Visibility</span>
+            <i class="bi bi-eye fs-4 text-primary"></i>
+          </div>
+          <h4 class="fw-bold mt-3">10</h4>
+          <p class="text-secondary mb-0">km</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Precipitation -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm hourly-card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">Precipitation</span>
+            <i class="bi bi-droplet fs-4 text-primary"></i>
+          </div>
+          <h4 class="fw-bold mt-3">0</h4>
+          <p class="text-secondary mb-0">mm</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pressure -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm hourly-card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">Pressure</span>
+            <i class="bi bi-speedometer2 fs-4 text-primary"></i>
+          </div>
+          <h4 class="fw-bold mt-3">1015</h4>
+          <p class="text-secondary mb-0">mb</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- UV Index -->
+    <div class="col-6 col-md-3">
+      <div class="card h-100 shadow-sm hourly-card">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <span class="text-secondary">UV Index</span>
+            <i class="bi bi-sun fs-4 text-warning"></i>
+          </div>
+          <h4 class="fw-bold mt-3">3.9</h4>
+          <p class="text-secondary mb-0">Moderate</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+</main>
+
+
+
+    
+<!-- WEATHER DASHBOARD START -->
+
+
+<!-- WEATHER PAGE START -->
+
+    <!-- HEADER END -->
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

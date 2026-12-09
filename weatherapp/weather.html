@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Atmos - Weather Intelligence</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body class="bg-dark">
+
+<div class="container-fluid">
+<div class="row">
+
+<!-- SIDEBAR -->
+<aside class="col-lg-2 bg-white border-end min-vh-100 p-3">
+
+    <a href="#" class="navbar-brand fw-bold fs-4 text-primary d-block mb-5">
+        <i class="bi bi-cloud-sun-fill"></i> ATMOS
+    </a>
+
+    <p class="text-secondary small fw-semibold">MAIN MENU</p>
+
+    <nav class="nav flex-column gap-2">
+
+        <a href="#" class="nav-link active bg-primary text-white rounded">
+            <i class="bi bi-grid me-2"></i> Overview
+        </a>
+
+        <a href="#" class="nav-link text-secondary">
+            <i class="bi bi-cloud-sun me-2"></i> Weather
+        </a>
+
+        <a href="#" class="nav-link text-secondary">
+            <i class="bi bi-wind me-2"></i> Air Quality
+        </a>
+
+        <a href="#" class="nav-link text-secondary">
+            <i class="bi bi-calendar-week me-2"></i> Forecast
+        </a>
+
+        <a href="#" class="nav-link text-secondary">
+            <i class="bi bi-geo-alt me-2"></i> Locations
+        </a>
+
+    </nav>
+
+    <hr>
+
+    <p class="text-secondary small fw-semibold">PREFERENCES</p>
+
+    <nav class="nav flex-column gap-2">
+
+        <a href="#" class="nav-link text-secondary">
+            <i class="bi bi-bell me-2"></i> Alerts
+        </a>
+
+        <a href="#" class="nav-link text-secondary">
+            <i class="bi bi-gear me-2"></i> Settings
+        </a>
+
+    </nav>
+
+    <div class="mt-5 p-3 bg-primary-subtle rounded">
+        <i class="bi bi-info-circle text-primary fs-4"></i>
+        <p class="fw-semibold mt-2 mb-1">Weather Intelligence</p>
+        <small class="text-secondary">Monitor atmospheric conditions in real time.</small>
+    </div>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+<main class="col-lg-10 p-3 p-lg-4">
+
+    <!-- TOP NAVBAR -->
+    <nav class="navbar bg-white rounded border px-3 mb-4">
+
+        <div>
+            <h5 class="fw-bold mb-0">Weather Intelligence</h5>
+            <small class="text-secondary">Global environmental monitoring platform</small>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+
+            <div class="input-group">
+                <span class="input-group-text bg-light border-end-0">
+                    <i class="bi bi-search"></i>
+                </span>
+                <input type="search" class="form-control bg-light border-start-0"
+                    placeholder="Search city...">
+            </div>
+
+            <button class="btn btn-light border">
+                <i class="bi bi-bell"></i>
+            </button>
+
+            <div class="d-none d-md-block">
+                <span class="fw-semibold">Administrator</span>
+                <small class="d-block text-secondary">Weather Observer</small>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- PAGE HEADER -->
+    <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+
+        <div>
+            <h3 class="fw-bold">Dashboard Overview</h3>
+            <p class="text-secondary mb-0">Monitor weather and environmental conditions.</p>
+        </div>
+
+        <button class="btn btn-outline-primary">
+            <i class="bi bi-download me-2"></i> Export Report
+        </button>
+
+    </div>
+
+
+    <!-- LOCATION -->
+    <div class="card border-0 shadow-sm mb-4">
+        <div class="card-body d-flex justify-content-between align-items-center flex-wrap">
+
+            <div>
+                <small class="text-secondary">CURRENT LOCATION</small>
+                <h5 class="fw-bold mb-1">
+                    <i class="bi bi-geo-alt-fill text-primary"></i>
+                    New Delhi, India
+                </h5>
+                <small class="text-secondary">Last updated: Demo data</small>
+            </div>
+
+            <span class="badge bg-success-subtle text-success fs-6">
+                <i class="bi bi-check-circle"></i> Monitoring
+            </span>
+
+        </div>
+    </div>
+
+
+    <!-- WEATHER AND AQI -->
+    <div class="row g-4 mb-4">
+
+        <!-- WEATHER OVERVIEW -->
+        <div class="col-xl-8">
+
+            <div class="card border-0 shadow-sm h-100">
+
+                <div class="card-header bg-white border-0 pt-4 px-4">
+                    <div class="d-flex justify-content-between">
+                        <h5 class="fw-bold">Current Weather Conditions</h5>
+                        <span class="badge bg-primary-subtle text-primary">Weather</span>
+                    </div>
+                </div>
+
+                <div class="card-body px-4">
+
+                    <div class="row align-items-center">
+
+                        <div class="col-md-6">
+
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="bi bi-cloud-sun-fill display-1 text-warning"></i>
+
+                                <div>
+                                    <h1 class="display-3 fw-bold">28°C</h1>
+                                    <h6 class="text-secondary">Partly Cloudy</h6>
+                                </div>
+                            </div>
+
+                            <p class="text-secondary mt-3">
+                                Feels like 30°C · H: 31° L: 19°
+                            </p>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <div class="row g-3">
+
+                                <div class="col-6">
+                                    <div class="bg-light rounded p-3">
+                                        <i class="bi bi-droplet text-primary fs-4"></i>
+                                        <small class="d-block text-secondary">Humidity</small>
+                                        <h5 class="fw-bold">65%</h5>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="bg-light rounded p-3">
+                                        <i class="bi bi-wind text-primary fs-4"></i>
+                                        <small class="d-block text-secondary">Wind Speed</small>
+                                        <h5 class="fw-bold">12 km/h</h5>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="bg-light rounded p-3">
+                                        <i class="bi bi-speedometer2 text-primary fs-4"></i>
+                                        <small class="d-block text-secondary">Pressure</small>
+                                        <h5 class="fw-bold">1012 hPa</h5>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="bg-light rounded p-3">
+                                        <i class="bi bi-eye text-primary fs-4"></i>
+                                        <small class="d-block text-secondary">Visibility</small>
+                                        <h5 class="fw-bold">8 km</h5>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- AQI -->
+        <div class="col-xl-4">
+
+            <div class="card border-0 shadow-sm h-100">
+
+                <div class="card-header bg-white border-0 pt-4 px-4">
+                    <h5 class="fw-bold">Air Quality Index</h5>
+                </div>
+
+                <div class="card-body px-4">
+
+                    <div class="text-center">
+
+                        <h1 class="display-1 fw-bold text-warning">124</h1>
+
+                        <span class="badge bg-warning-subtle text-dark fs-6">
+                            Moderate
+                        </span>
+
+                        <p class="text-secondary mt-3">
+                            Air quality is acceptable, but sensitive individuals may experience effects.
+                        </p>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>PM2.5</span>
+                        <strong>45 µg/m³</strong>
+                    </div>
+
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-warning" style="width:65%"></div>
+                    </div>
+
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>PM10</span>
+                        <strong>78 µg/m³</strong>
+                    </div>
+
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-info" style="width:45%"></div>
+                    </div>
+
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>NO2</span>
+                        <strong>22 µg/m³</strong>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar bg-success" style="width:30%"></div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- HOURLY FORECAST -->
+    <div class="card border-0 shadow-sm mb-4">
+
+        <div class="card-header bg-white border-0 p-4">
+            <div class="d-flex justify-content-between">
+                <h5 class="fw-bold">Hourly Forecast</h5>
+                <a href="#" class="text-decoration-none">View All</a>
+            </div>
+        </div>
+
+        <div class="card-body pt-0">
+
+            <div class="row text-center g-3">
+
+                <div class="col-4 col-md-2">
+                    <div class="border rounded p-3">
+                        <small class="text-secondary">Now</small>
+                        <i class="bi bi-sun-fill d-block fs-2 text-warning my-3"></i>
+                        <h5 class="fw-bold">28°</h5>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-2">
+                    <div class="border rounded p-3">
+                        <small class="text-secondary">01 PM</small>
+                        <i class="bi bi-cloud-sun d-block fs-2 text-warning my-3"></i>
+                        <h5 class="fw-bold">30°</h5>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-2">
+                    <div class="border rounded p-3">
+                        <small class="text-secondary">02 PM</small>
+                        <i class="bi bi-cloud d-block fs-2 text-secondary my-3"></i>
+                        <h5 class="fw-bold">29°</h5>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-2">
+                    <div class="border rounded p-3">
+                        <small class="text-secondary">03 PM</small>
+                        <i class="bi bi-cloud-sun d-block fs-2 text-warning my-3"></i>
+                        <h5 class="fw-bold">27°</h5>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-2">
+                    <div class="border rounded p-3">
+                        <small class="text-secondary">04 PM</small>
+                        <i class="bi bi-cloud-rain d-block fs-2 text-primary my-3"></i>
+                        <h5 class="fw-bold">25°</h5>
+                    </div>
+                </div>
+
+                <div class="col-4 col-md-2">
+                    <div class="border rounded p-3">
+                        <small class="text-secondary">05 PM</small>
+                        <i class="bi bi-moon-stars d-block fs-2 text-secondary my-3"></i>
+                        <h5 class="fw-bold">23°</h5>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- WEEKLY FORECAST AND SUN DETAILS -->
+    <div class="row g-4 mb-4">
+
+        <div class="col-xl-8">
+
+            <div class="card border-0 shadow-sm">
+
+                <div class="card-header bg-white border-0 p-4">
+                    <h5 class="fw-bold">7-Day Weather Forecast</h5>
+                </div>
+
+                <div class="card-body pt-0 table-responsive">
+
+                    <table class="table align-middle">
+
+                        <thead class="table-light">
+                            <tr>
+                                <th>Day</th>
+                                <th>Condition</th>
+                                <th>Humidity</th>
+                                <th>Wind</th>
+                                <th>Temperature</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Monday</td>
+                                <td><i class="bi bi-sun-fill text-warning"></i> Sunny</td>
+                                <td>45%</td>
+                                <td>10 km/h</td>
+                                <td class="fw-bold">31° / 19°</td>
+                            </tr>
+
+                            <tr>
+                                <td>Tuesday</td>
+                                <td><i class="bi bi-cloud-sun text-warning"></i> Cloudy</td>
+                                <td>55%</td>
+                                <td>12 km/h</td>
+                                <td class="fw-bold">29° / 18°</td>
+                            </tr>
+
+                            <tr>
+                                <td>Wednesday</td>
+                                <td><i class="bi bi-cloud text-secondary"></i> Cloudy</td>
+                                <td>60%</td>
+                                <td>15 km/h</td>
+                                <td class="fw-bold">27° / 17°</td>
+                            </tr>
+
+                            <tr>
+                                <td>Thursday</td>
+                                <td><i class="bi bi-cloud-rain text-primary"></i> Rainy</td>
+                                <td>75%</td>
+                                <td>18 km/h</td>
+                                <td class="fw-bold">25° / 16°</td>
+                            </tr>
+
+                            <tr>
+                                <td>Friday</td>
+                                <td><i class="bi bi-sun-fill text-warning"></i> Sunny</td>
+                                <td>40%</td>
+                                <td>9 km/h</td>
+                                <td class="fw-bold">30° / 18°</td>
+                            </tr>
+
+                            <tr>
+                                <td>Saturday</td>
+                                <td><i class="bi bi-cloud-sun text-warning"></i> Partly Cloudy</td>
+                                <td>50%</td>
+                                <td>11 km/h</td>
+                                <td class="fw-bold">28° / 17°</td>
+                            </tr>
+
+                            <tr>
+                                <td>Sunday</td>
+                                <td><i class="bi bi-sun-fill text-warning"></i> Sunny</td>
+                                <td>42%</td>
+                                <td>8 km/h</td>
+                                <td class="fw-bold">32° / 20°</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- SUN INFORMATION -->
+        <div class="col-xl-4">
+
+            <div class="card border-0 shadow-sm h-100">
+
+                <div class="card-header bg-white border-0 p-4">
+                    <h5 class="fw-bold">Sun & UV Information</h5>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+
+                        <div>
+                            <small class="text-secondary">Sunrise</small>
+                            <h4 class="fw-bold">06:45 AM</h4>
+                        </div>
+
+                        <i class="bi bi-sunrise display-5 text-warning"></i>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+
+                        <div>
+                            <small class="text-secondary">Sunset</small>
+                            <h4 class="fw-bold">05:25 PM</h4>
+                        </div>
+
+                        <i class="bi bi-sunset display-5 text-warning"></i>
+
+                    </div>
+
+                    <hr>
+
+                    <small class="text-secondary">UV Index</small>
+
+                    <div class="d-flex justify-content-between mt-2">
+                        <h3 class="fw-bold">5</h3>
+                        <span class="badge bg-warning-subtle text-dark">Moderate</span>
+                    </div>
+
+                    <div class="progress mt-2">
+                        <div class="progress-bar bg-warning" style="width:50%"></div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- AIR POLLUTION -->
+    <div class="card border-0 shadow-sm mb-4">
+
+        <div class="card-header bg-white border-0 p-4">
+            <h5 class="fw-bold">Air Pollution Monitoring</h5>
+            <p class="text-secondary mb-0">Atmospheric pollutant concentration</p>
+        </div>
+
+        <div class="card-body">
+
+            <div class="row g-3">
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <div class="bg-light rounded p-3 text-center">
+                        <h6 class="text-secondary">PM2.5</h6>
+                        <h4 class="fw-bold">45</h4>
+                        <small>µg/m³</small>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <div class="bg-light rounded p-3 text-center">
+                        <h6 class="text-secondary">PM10</h6>
+                        <h4 class="fw-bold">78</h4>
+                        <small>µg/m³</small>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <div class="bg-light rounded p-3 text-center">
+                        <h6 class="text-secondary">CO</h6>
+                        <h4 class="fw-bold">0.8</h4>
+                        <small>mg/m³</small>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <div class="bg-light rounded p-3 text-center">
+                        <h6 class="text-secondary">NO2</h6>
+                        <h4 class="fw-bold">22</h4>
+                        <small>µg/m³</small>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <div class="bg-light rounded p-3 text-center">
+                        <h6 class="text-secondary">SO2</h6>
+                        <h4 class="fw-bold">12</h4>
+                        <small>µg/m³</small>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <div class="bg-light rounded p-3 text-center">
+                        <h6 class="text-secondary">O3</h6>
+                        <h4 class="fw-bold">35</h4>
+                        <small>µg/m³</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="border-top pt-4 pb-3 text-center text-secondary">
+        <h6 class="fw-bold text-primary">ATMOS WEATHER INTELLIGENCE</h6>
+        <small>Professional Weather & Environmental Monitoring Platform</small>
+        <p class="mt-2 mb-0 small">© 2026 Atmos. All rights reserved.</p>
+    </footer>
+
+</main>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
