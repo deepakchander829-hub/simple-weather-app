@@ -1,0 +1,65 @@
+body {
+
+    background-image: url('weather-assets/images/sunny.jpg');
+}
+
+.liquid-glass {
+    background: linear-gradient(135deg,
+            rgba(0, 0, 0, 0.45),
+            rgba(31, 4, 236, 0.55));
+
+    backdrop-filter: blur(50px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(100%);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 1.25rem;
+
+    box-shadow:
+        0 12px 30px rgba(114, 98, 98, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+    color: #fff;
+}
+
+
+
+/* Liquid Glass FAQ */
+#weatherFAQ .accordion-item {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 12px !important;
+    margin-bottom: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+#weatherFAQ .accordion-button {
+    background: transparent !important;
+    color: #fff !important;
+    box-shadow: none !important;
+    font-weight: 600;
+}
+
+#weatherFAQ .accordion-button:not(.collapsed) {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #fff !important;
+}
+
+#weatherFAQ .accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+#weatherFAQ .accordion-body {
+    background: transparent !important;
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+#weatherFAQ .accordion {
+    background: transparent !important;
+}
+
+header {
+
+    background-color: rgb(13, 32, 236)
+}
